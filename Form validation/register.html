@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Form validation</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.17.0/dist/jquery.validate.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <style>
+  	.error{
+    	color: red;
+        font-style: italic;
+    }
+	.results {
+	  width: 90vw;
+	  max-width: 550px;
+	  margin: 8vh auto;
+	}
+	.results pre {
+	  margin-top: 5px;
+	  padding: 0.5rem 1rem;
+	  background: $color-lightest;
+	  border: 2px solid var(--color-gray-light);
+	}
+  </style>
+</head>
+<body>
+	<div class = "container">
+    	<div class = "col-md-6 col-md-offset-3">
+        	<div class = "panel panel-primary">
+            	<div class = "panel-heading">
+                	Form validation
+                </div>
+                <div class = "panel-body">
+				<section class="registration-form">
+                	<form id = "registration">
+					<label for="Username">Username <span class="required">*</span></label>
+                    	<input type = "text" class = "form-control" name = "username" placeholder = "Username"/>
+                        <br/>
+						<label for="email">Email<span class="required">*</span></label>
+                        <input type = "text" class = "form-control" name = "email" placeholder = "Email"/>
+                        <br/>
+						<label for="address">Address</label>
+						 <textarea class = "form-control" name = "address" placeholder="Address"></textarea>
+                        <br/>
+						<label for="phoneno">Phone number</label>
+						<input type = "text" class = "form-control" name = "phoneno" placeholder = "Phone number"/>
+                        <br/>
+						<label for="gender">Gender<span class="required">*</span></label>
+						<div class = "gender">
+							<label class="radio-inline"><input type="radio" name="gender" value="Male"  class = "form-contorl" checked / >Male</label>
+							<label class="radio-inline"><input type="radio" name="gender" value="Female"class = "form-contorl" />Female</label>       
+                        </div>
+                        <br/>
+                        <label for="role">Role</label>
+					    <select id="roles" name="roles" required>
+						<option value="" selected>User</option>
+                            <option>Manager</option>
+                            <option>Admin</option>
+							<option>Super</option>
+                        </select>
+                        <br/>
+						<label for="password">Password<span class="required">*</span></label>
+                        <input type = "password" class = "form-control" name = "password" placeholder = "Password" id = "password"/>
+                        <br/>
+						<label for="confirmpassword">Confirm Password<span class="required">*</span></label>
+                        <input type = "password" class = "form-control" name = "confirmpsw" placeholder = "Confirm Password"/>
+                        <br/>
+                       <button type = "submit" class = "btn btn-primary">Submit</button>
+                    </form>
+					</section>
+					</div>
+            </div>
+        </div>
+		 <div class="results">
+	       <h2>Form Data</h2>
+		  <pre></pre>
+	    </div>
+    </div>
+	<script src="js/register.js"></script>  
+</body>
+</html>
